@@ -1,0 +1,507 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<link rel="icon" href="data:,">
+<title>BIE – Bénin Infrastructures &amp; Énergie</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="BIE, entreprise béninoise basée à Cotonou : BTP et génie civil, énergie solaire, réseaux et fibre, maison connectée et intelligence artificielle.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>/* Mise en page : crème + bandes noires profondes, accent vert citron ; mobile d'abord. Identité volontairement unique (pas de mode sombre). */
+:root{--k:#050505;--k2:#0E0F0F;--k3:#161717;--k4:#1F2020;--cream:#FEFAF1;--cream2:#F9F3E9;--line:#ECE4D4;--lime:#D6F943;--lime2:#C5DE29;--olive:#6E8612;--g:#555555;--g2:#8A8A8A;--w:#FFFFFF;--on:#B8B8B8;
+--fd:"Plus Jakarta Sans",system-ui,Arial,sans-serif;--fb:"Inter",system-ui,Arial,sans-serif;--fs:"Mrs Saint Delafield",cursive;
+--gl:max(16px,env(safe-area-inset-left,0px));--gr:max(16px,env(safe-area-inset-right,0px));--sec:clamp(72px,9vw,120px);color-scheme:light}
+@media (min-width:700px){:root{--gl:max(32px,env(safe-area-inset-left,0px));--gr:max(32px,env(safe-area-inset-right,0px))}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+html.loading{overflow:hidden}
+body{margin:0;background:var(--cream);color:var(--k);font-family:var(--fb);font-size:15px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--lime2);outline-offset:3px}
+.wrap{max-width:1280px;margin:0 auto;padding-left:var(--gl);padding-right:var(--gr)}
+svg.i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+h1,h2,h3{font-family:var(--fd);margin:0;letter-spacing:-.035em;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(34px,5.4vw,60px);line-height:1.02}
+.lime{color:var(--lime)}.olive{color:var(--olive)}
+.lead{font-size:clamp(14.5px,1.4vw,16px);color:var(--g);max-width:520px;margin:18px 0 0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Chargement */
+.loader{position:fixed;inset:0;z-index:100;background:var(--k);display:flex;align-items:center;justify-content:center;transition:opacity .6s ease,visibility .6s}
+.loader.out{opacity:0;visibility:hidden}
+.ld-in{width:min(240px,60vw)}
+.ld-logo{width:100%;height:auto;color:var(--w)}
+.ld-bar{margin-top:22px;height:1px;background:#262626}.ld-bar span{display:block;height:100%;width:0;background:var(--lime)}
+.ld-meta{display:flex;justify-content:space-between;margin-top:10px;font-family:var(--fd);font-weight:600;font-size:9px;letter-spacing:2px;color:var(--g2)}
+.ld-meta span:last-child{color:var(--lime)}
+
+/* Boutons */
+.btn-l,.btn-w,.btn-d,.btn-g,.btn-o{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:7px 22px 7px 7px;border-radius:999px;font-family:var(--fd);font-weight:700;font-size:13.5px;text-decoration:none;border:1px solid transparent;transition:transform .15s,background .15s;cursor:pointer}
+.btn-l{background:var(--lime);color:var(--k)}.btn-l:hover{background:var(--lime2)}
+.btn-w{background:var(--w);color:var(--k);border-color:#D9D2C4}.btn-w:hover{border-color:var(--k)}
+.btn-d{background:var(--k);color:var(--w);font-size:12px;letter-spacing:.6px;margin-top:28px}.btn-d:hover{background:var(--k4)}
+.btn-g{background:transparent;color:var(--w);border-color:#333;padding:7px 22px}.btn-g:hover{border-color:var(--w)}
+.btn-o{background:transparent;color:var(--k);border-color:var(--k);padding:7px 18px;font-weight:700}.btn-o:hover{background:var(--k);color:var(--w)}
+.btn-o svg{width:18px;height:18px}
+.bi{width:32px;height:32px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--k);color:var(--lime);flex:none}
+.bi svg{width:15px;height:15px}
+.btn-w .bi.d{background:transparent;border:1px solid var(--k);color:var(--k)}.btn-w .bi.d svg{fill:currentColor;width:12px;height:12px}
+.btn-d .bi{background:var(--lime);color:var(--k)}
+.btn-l:hover,.btn-w:hover,.btn-d:hover{transform:translateY(-1px)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;align-items:center}
+@media (max-width:459px){.acts .btn-l,.acts .btn-w{flex:1 1 100%}}
+
+/* Numéros de section */
+.sn{display:flex;align-items:center;gap:12px;margin:0 0 18px;font-family:var(--fd);font-weight:700;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--k)}
+.sn b{color:var(--olive);font-weight:800}.sn i{width:32px;height:1px;background:#CFC7B6}
+.sn.d{color:var(--w)}.sn.d b{color:var(--lime)}.sn.d i{background:#3A3A3A}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0;font-family:var(--fd);font-weight:700;font-size:10.5px;letter-spacing:1.8px;color:var(--k)}
+.flow i svg{width:12px;height:12px;color:var(--g2)}.flow.d{color:var(--w)}.flow.r{justify-content:flex-end;margin-bottom:16px}
+
+/* En-tête flottant */
+html.lock{overflow:hidden}
+.top{position:fixed;z-index:50;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));top:calc(env(safe-area-inset-top,0px) + 10px);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 16px;border-radius:28px;border:1px solid transparent;transition:background .5s,box-shadow .5s,border-color .5s,padding .5s}
+.top.scrolled{background:rgba(236,232,222,.72);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-color:rgba(255,255,255,.7);box-shadow:0 18px 40px -18px rgba(5,5,5,.35)}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--k);min-width:0}
+.logo{height:28px;width:auto;flex:none}
+.bt{display:block;border-left:1px solid #BDB5A3;padding-left:14px;font-family:var(--fd);line-height:1.25;white-space:nowrap}
+.bt b{display:block;font-weight:700;font-size:12.5px;letter-spacing:.8px}.bt b+b{font-weight:600;font-size:9px;letter-spacing:3px;color:var(--g)}
+@media (max-width:359px){.bt{display:none}}
+.nav{display:none;align-items:center;gap:2px}
+.nav > a,.dd-b{position:relative;text-decoration:none;font:inherit;font-family:var(--fd);font-weight:500;font-size:13px;padding:9px 15px;border-radius:999px;color:var(--k);background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+.nav > a:hover,.dd-b:hover{background:rgba(5,5,5,.06)}
+.nav > a.on{background:var(--k);color:var(--w);font-weight:700;padding-left:26px}
+.nav > a.on::before{content:"";position:absolute;left:13px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--lime)}
+.chev{width:14px;height:14px;transition:transform .2s}.dd.open .chev{transform:rotate(180deg)}
+.dd{position:relative}
+.dd-m{position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,6px);min-width:240px;background:var(--k);border-radius:18px;padding:8px;display:grid;opacity:0;visibility:hidden;transition:.2s;box-shadow:0 24px 50px -20px rgba(5,5,5,.6)}
+.dd.open .dd-m{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.dd-m a{display:flex;align-items:center;gap:10px;color:var(--w);text-decoration:none;font-family:var(--fd);font-weight:600;font-size:13.5px;padding:11px 12px;border-radius:12px}
+.dd-m a svg{color:var(--lime)}.dd-m a:hover{background:var(--k4)}
+.hr{display:flex;align-items:center;gap:8px;flex:none}
+.top-wa{display:none}
+.wa-sq{width:48px;height:48px;border-radius:16px;background:var(--w);display:flex;align-items:center;justify-content:center;color:#25D366;box-shadow:0 6px 16px -8px rgba(5,5,5,.3)}
+.wa-sq svg{width:26px;height:26px}
+.burger{width:48px;height:48px;border-radius:16px;background:var(--k);border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
+.burger span{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--w)}
+@media (min-width:1100px){.nav{display:flex}.top-wa{display:inline-flex}.wa-sq,.burger{display:none}.top{left:max(24px,env(safe-area-inset-left,0px));right:max(24px,env(safe-area-inset-right,0px));padding:10px 12px 10px 22px}}
+/* Menu plein écran */
+.fsm{position:fixed;inset:0;z-index:60;background:var(--k);color:var(--w);display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 20px) max(24px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 28px) max(24px,env(safe-area-inset-left,0px));clip-path:circle(0 at calc(100% - 44px) 44px);transition:clip-path .6s cubic-bezier(.7,0,.2,1);visibility:hidden;overflow-y:auto}
+.fsm.open{clip-path:circle(150% at calc(100% - 44px) 44px);visibility:visible}
+.fsm::before{content:"";position:absolute;left:30%;top:30%;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(214,249,67,.16),transparent 65%);pointer-events:none}
+.fsm-top{position:relative;display:flex;align-items:center;justify-content:space-between}
+.fsm .brand{color:var(--w)}.fsm .bt{border-color:#3A3A3A}.fsm .bt b+b{color:var(--g2)}
+.fsm-x{width:48px;height:48px;border-radius:50%;background:var(--lime);border:0;color:var(--k);display:flex;align-items:center;justify-content:center;cursor:pointer}.fsm-x svg{width:20px;height:20px;stroke-width:2.2}
+.fsm-n{position:relative;margin-top:44px;display:flex;flex-direction:column}
+.fsm-n a{display:flex;align-items:baseline;gap:18px;padding:12px 0;border-bottom:1px solid #1E1E1E;color:var(--w);text-decoration:none;font-family:var(--fd);font-weight:800;font-size:clamp(34px,9vw,44px);letter-spacing:-.04em;line-height:1.1;transform:translateY(20px);opacity:0;transition:transform .5s,opacity .5s}
+.fsm.open .fsm-n a{transform:none;opacity:1}
+.fsm.open .fsm-n a:nth-child(2){transition-delay:.05s}.fsm.open .fsm-n a:nth-child(3){transition-delay:.1s}.fsm.open .fsm-n a:nth-child(4){transition-delay:.15s}.fsm.open .fsm-n a:nth-child(5){transition-delay:.2s}.fsm.open .fsm-n a:nth-child(6){transition-delay:.25s}
+.fsm-n small{font-size:12px;font-weight:800;color:var(--lime);letter-spacing:0;min-width:20px}
+.fsm-n a:hover{color:var(--lime)}
+.fsm-cta{position:relative;margin-top:auto;justify-content:center;min-height:56px;font-size:14px;letter-spacing:.6px}
+.fsm-f{position:relative;margin:16px 0 0;text-align:center;font-family:var(--fd);font-weight:600;font-size:11px;letter-spacing:2px;color:var(--g2)}
+/* Bouton flottant Discutons */
+.float-cta{position:fixed;z-index:45;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);transform:translate(-50%,24px);display:flex;align-items:center;gap:14px;height:58px;padding:5px 30px 5px 5px;border-radius:999px;background:rgba(14,15,15,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--w);text-decoration:none;font-family:var(--fd);font-weight:800;font-size:14px;letter-spacing:2px;opacity:0;visibility:hidden;transition:opacity .4s,transform .4s,visibility .4s;box-shadow:0 18px 40px -12px rgba(5,5,5,.5)}
+.float-cta.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.fci{width:48px;height:48px;border-radius:50%;background:var(--lime);color:var(--k);display:flex;align-items:center;justify-content:center}.fci svg{width:18px;height:18px;stroke-width:2.2}
+@media (min-width:1100px){.float-cta{display:none}}
+/* Héros */
+.hero{position:relative;overflow:hidden;padding-block:calc(env(safe-area-inset-top,0px) + 96px) 28px}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none}
+.b1{width:520px;height:520px;background:radial-gradient(circle,#E9FA9A,transparent 65%);right:-120px;top:40px}
+.b2{width:380px;height:380px;background:radial-gradient(circle,#F0F7C8,transparent 65%);left:-140px;bottom:0}
+.hg{position:relative;display:grid;gap:24px;grid-template-areas:'t' 'v' 'b'}
+.h-top{grid-area:t}.hv{grid-area:v}.h-bot{grid-area:b}
+@media (min-width:1024px){.hg{grid-template-columns:1fr 1.05fr;grid-template-areas:'t v' 'b v';column-gap:8px;row-gap:0;align-items:start}.h-top{align-self:end}}
+.chip{display:inline-flex;flex-wrap:wrap;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;background:var(--w);border:1px solid var(--line);font-size:12px;font-weight:500}
+.chip b{font-size:6px;color:var(--k)}.chip svg{width:14px;height:14px;color:var(--olive)}
+h1{margin-top:22px;font-weight:800;font-size:clamp(34px,4.9vw,58px);line-height:1.06;letter-spacing:-.04em}
+.hl-g{background:linear-gradient(90deg,#4F6A06,#9DC21E);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:440px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:11.5px;font-weight:500;text-align:center}
+.tile span{width:100%;max-width:64px;height:52px;border-radius:14px;background:var(--w);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px -10px rgba(5,5,5,.25)}
+.avail{display:flex;align-items:center;gap:10px;margin:20px 0 0;font-size:13px;color:var(--g)}
+.avail svg{width:16px;height:16px}
+.dot{width:8px;height:8px;border-radius:50%;background:#7BC043;box-shadow:0 0 0 4px rgba(123,192,67,.18)}
+.hv{position:relative;min-height:440px;display:flex;align-items:flex-end;justify-content:center}
+@media (min-width:640px){.hv{min-height:540px}}
+.ring{position:absolute;left:50%;top:44%;width:min(115%,620px);aspect-ratio:1.5;transform:translate(-50%,-50%) rotate(-18deg);border-radius:50%;border:clamp(26px,4vw,44px) solid transparent;background:conic-gradient(from 90deg,#E8F7A6,#D6F943,#A9BF2E,#F6F2E6,#D6F943,#E8F7A6) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) padding-box exclude,linear-gradient(#000 0 0);filter:drop-shadow(0 30px 40px rgba(110,134,18,.35));opacity:.9}
+.hphoto{position:relative;width:min(78%,400px);aspect-ratio:4/5;border-radius:200px 200px 28px 28px;background:linear-gradient(180deg,#ECE6D8,#DCD4C2);display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 40px 60px -40px rgba(5,5,5,.5)}
+.hphoto span{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;font-family:var(--fd);font-weight:600;font-size:13px;color:var(--g)}
+.hphoto svg{width:42px;height:42px;stroke-width:1.3;color:var(--olive)}
+.hphoto img{width:100%;height:100%;object-fit:cover}
+.fc{position:absolute;display:flex;align-items:flex-start;gap:10px;padding:12px 14px;border-radius:18px;background:rgba(14,15,15,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--w);text-decoration:none;box-shadow:0 24px 40px -20px rgba(5,5,5,.6);border:1px solid rgba(255,255,255,.08);max-width:230px}
+.fc strong{display:block;font-family:var(--fd);font-size:14.5px;line-height:1.2}.fc small{display:block;font-size:11px;color:var(--on);line-height:1.35;margin-top:3px}
+.fi{width:38px;height:38px;border-radius:11px;background:var(--k3);border:1px solid #2A2A2A;display:flex;align-items:center;justify-content:center;color:var(--lime);flex:none}
+.fa{margin-left:6px;width:22px;height:22px;display:flex;align-items:center;justify-content:center;color:var(--on)}.fa svg{width:14px;height:14px}
+.fc1{left:2%;top:8%}.fc2{right:0;top:22%}.fc3{right:2%;bottom:20%}
+.sig-x{position:absolute;right:6%;bottom:2%;font-family:var(--fs);font-size:clamp(52px,7vw,84px);line-height:1;color:var(--k);transform:rotate(-12deg)}
+@media (max-width:519px){.fc{padding:9px 10px;gap:8px;max-width:160px}.fc small,.fa{display:none}.fi{width:30px;height:30px;border-radius:9px}.fc strong{font-size:12.5px}.fc3{display:none}}
+.stats{position:relative;margin-top:28px;z-index:3;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:16px clamp(14px,3vw,34px);border-radius:24px;background:rgba(17,17,17,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--w);max-width:1000px;margin-inline:auto}
+@media (min-width:900px){.stats{border-radius:999px}.stats>div+div{padding-left:22px}}
+.stats>div{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:0}
+.stats>div+div{border-left:1px solid rgba(255,255,255,.12);padding-left:10px}
+@media (min-width:900px){.stats>div{flex-direction:row;align-items:center;justify-content:center;gap:12px}}
+.stats svg{width:24px;height:24px;color:var(--lime);stroke-width:1.5}
+.stats strong{display:block;font-family:var(--fd);font-weight:800;font-size:19px;line-height:1.1}.stats small{display:block;font-size:11px;line-height:1.3;color:var(--on)}
+@media (max-width:420px){.stats strong{font-size:17px}.stats small{font-size:10px}}
+
+/* Sections sombres */
+.dk{background:var(--k);color:var(--w);padding-block:var(--sec) 48px;position:relative;overflow:hidden}
+.dk .lead{color:var(--on)}
+.dh{display:grid;gap:36px;align-items:center}
+@media (min-width:1024px){.dh{grid-template-columns:1fr 1.1fr;gap:48px}}
+.dh h2{font-size:clamp(38px,5.4vw,62px)}
+.dvis{position:relative;aspect-ratio:4/3;max-width:560px;width:100%;justify-self:center}
+.orb{position:absolute;inset:6% 12%;border-radius:50%;background:radial-gradient(circle at 40% 35%,rgba(214,249,67,.55),rgba(214,249,67,.08) 55%,transparent 70%);filter:blur(10px)}
+.dvis img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:26px;border:1px solid #2A2A2A;box-shadow:0 40px 80px -40px rgba(214,249,67,.35)}
+.dvis.noimg{background:var(--k3);border-radius:26px}
+.dside{display:grid;gap:26px}
+@media (min-width:1100px){.dside{justify-items:end;text-align:right}}
+.mstats{display:flex;gap:22px}
+.mstats div{min-width:0}.mstats div+div{border-left:1px solid #2A2A2A;padding-left:18px}
+.mstats strong{display:block;font-family:var(--fd);font-weight:800;font-size:26px;line-height:1}.mstats span{display:block;margin-top:6px;font-size:11.5px;color:var(--on);text-align:left}
+.dsig{margin:0;font-family:var(--fd)}.dsig span{display:block;margin-bottom:10px;font-family:var(--fs);font-size:40px;line-height:1;color:var(--w);transform:rotate(-6deg)}.dsig small{display:block;margin-top:8px;font-size:11.5px;color:var(--on);line-height:1.4}
+.xrow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,76%);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:48px;padding-bottom:10px;scrollbar-width:thin;scrollbar-color:#333 transparent}
+@media (min-width:640px){.xrow{grid-auto-columns:minmax(240px,40%)}}
+@media (min-width:1100px){.xrow{grid-auto-flow:row;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible}}
+.xc{scroll-snap-align:start;background:var(--k2);border:1px solid #1E1E1E;border-radius:18px;padding:10px 10px 16px;display:flex;flex-direction:column;min-width:0}
+.pv{position:relative;height:140px;border-radius:12px;background:linear-gradient(160deg,#151616,#0A0B0B);overflow:hidden;display:flex;align-items:center;justify-content:center;border:1px solid #1E1E1E}
+.pv .glow{position:absolute;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(214,249,67,.35),transparent 65%);right:-40px;top:-40px}
+.pvi{position:relative;width:48px;height:48px;fill:none;stroke:var(--lime);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.pv.ph{background:var(--w)}.pv.ph img{width:100%;height:100%;object-fit:contain;padding:8px}
+.pv.noimg::after{content:"Photo à ajouter";color:var(--on);font-size:12px}
+.xn{margin:14px 6px 0;font-family:var(--fd);font-weight:800;font-size:12px;color:var(--lime)}
+.xc h3{margin:2px 6px 0;font-size:17px;font-weight:800;letter-spacing:-.02em}
+.xm{margin:2px 6px 10px;font-size:11.5px;color:var(--g2)}
+.xf{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:auto 6px 0}
+.xf p{margin:0;font-size:12.5px;color:var(--on);line-height:1.45}
+.ar{width:32px;height:32px;border-radius:50%;border:1px solid #3A3A3A;display:flex;align-items:center;justify-content:center;color:var(--w);flex:none}
+.ar svg{width:14px;height:14px}.ar:hover{background:var(--lime);border-color:var(--lime);color:var(--k)}
+.sbar{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;padding:18px 22px;border:1px solid #1E1E1E;border-radius:18px;background:var(--k2)}
+.sb-t{display:flex;align-items:center;gap:14px;padding-right:28px}
+@media (min-width:900px){.sb-t{border-right:1px solid #2A2A2A}}
+.sb-t b{font-family:var(--fd);font-size:12px;letter-spacing:.6px;line-height:1.5}
+.si{width:42px;height:42px;border-radius:50%;background:var(--k3);display:flex;align-items:center;justify-content:center;color:var(--lime)}
+.sb-l{display:flex;flex-wrap:wrap;gap:12px 22px;font-size:12px;font-weight:500;color:var(--on)}
+.sb-l span{display:inline-flex;align-items:center;gap:7px}.sb-l svg{width:15px;height:15px}
+
+/* Catalogue */
+.dk2{padding-top:72px;padding-bottom:var(--sec);border-top:1px solid #151515}
+.dk2::before{content:"";position:absolute;right:-200px;top:120px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(214,249,67,.12),transparent 65%);pointer-events:none}
+.s2h{display:grid;gap:22px;align-items:end;margin-bottom:34px}
+@media (min-width:1024px){.s2h{grid-template-columns:1fr auto}}
+.s2h h2{font-size:clamp(34px,5vw,56px)}
+.s2h .lead{color:var(--on)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start}
+@media (min-width:900px){.filters{justify-content:flex-end;max-width:460px}}
+.filters button{font:inherit;font-family:var(--fd);font-weight:700;font-size:12.5px;min-height:40px;padding:6px 16px;border-radius:999px;border:1px solid #2E2E2E;background:transparent;color:var(--w);cursor:pointer}
+.filters button i{font-style:normal;margin-left:4px;color:var(--g2);font-weight:600}
+.filters button[aria-pressed="true"]{background:var(--lime);border-color:var(--lime);color:var(--k)}.filters button[aria-pressed="true"] i{color:var(--olive)}
+.pgrid{position:relative;display:grid;gap:14px}
+@media (min-width:640px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px){.pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pc{position:relative;background:var(--k2);border:1px solid #1E1E1E;border-radius:18px;padding:10px;display:flex;flex-direction:column;min-width:0;transition:border-color .15s}
+.pc:hover{border-color:#3A3A3A}.pc[hidden]{display:none}
+.pc .pv{height:190px}
+.ptag{position:absolute;left:20px;top:20px;font-size:10.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(5,5,5,.8);color:var(--w);border:1px solid #2E2E2E}
+.pnum{position:absolute;right:20px;top:18px;font-family:var(--fd);font-weight:800;font-size:13px;color:var(--lime)}
+.pc .pv.ph + .ptag + .pnum{color:var(--olive)}
+.pb{padding:14px 8px 4px;padding-right:44px}
+.pb h3{font-size:17px;font-weight:800;letter-spacing:-.02em}
+.pb p{margin:6px 0 0;font-size:12.5px;color:var(--on);line-height:1.5}
+.pb .pu{display:flex;align-items:center;gap:8px;margin-top:12px;font-weight:600;color:var(--lime2);font-size:12px}
+.pb .pu svg{width:16px;height:16px;padding:2px;border-radius:50%;background:var(--lime);color:var(--k);stroke-width:3}
+.pc .ar{position:absolute;right:16px;top:214px}
+
+/* Sections crème */
+.cr{padding-block:var(--sec);background:var(--cream)}
+.ag{display:grid;gap:40px}
+@media (min-width:1024px){.ag{grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}}
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 22px;font-family:var(--fd);font-weight:700;font-size:10.5px;letter-spacing:1.6px}
+.tags .tg{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:var(--w);border:1px solid var(--line)}
+.tags .tg b{width:6px;height:6px;border-radius:50%;background:var(--lime2)}.tags svg{width:12px;height:12px;color:var(--g2)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px;max-width:520px}
+.trio div{display:flex;gap:10px;align-items:flex-start}
+.trio span{width:30px;height:30px;border-radius:50%;background:var(--w);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex:none}
+.trio span svg{width:14px;height:14px}
+.trio p{margin:0;font-size:11.5px;color:var(--g);line-height:1.4}.trio b{display:block;font-family:var(--fd);font-size:10.5px;letter-spacing:1.4px;color:var(--k);margin-bottom:2px}
+.trio.sm div{border-top:2px solid var(--k);padding-top:10px}
+@media (max-width:459px){.trio{grid-template-columns:1fr}}
+.aside{display:grid;gap:14px}
+.acard{background:var(--w);border:1px solid var(--line);border-radius:20px;padding:20px 22px}
+.stats3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stats3 div+div{border-left:1px solid var(--line);padding-left:14px}
+.stats3 strong{display:block;font-family:var(--fd);font-weight:800;font-size:28px;line-height:1}.stats3 span{display:block;margin-top:8px;font-size:11.5px;color:var(--g);line-height:1.35}
+.stats3 strong::after{content:"";display:block;width:22px;height:3px;border-radius:2px;background:var(--lime2);margin-top:10px}
+.ak{margin:0 0 12px;font-family:var(--fd);font-weight:700;font-size:10.5px;letter-spacing:1.6px;color:var(--g)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}.chips span{font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--cream2);border:1px solid var(--line)}
+.cred{display:flex;gap:14px}.ci{width:40px;height:40px;border-radius:12px;background:var(--cream2);display:flex;align-items:center;justify-content:center;flex:none}
+.cred .ak{margin-bottom:2px;color:var(--k)}.cs{margin:0 0 8px;font-size:12px;color:var(--g)}.cred p:last-child{margin:0;font-size:13px;color:var(--g);line-height:1.5}
+
+/* Méthode */
+.mban{position:relative;overflow:hidden;background:var(--k);color:var(--w);border-radius:28px;padding:clamp(26px,4vw,44px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-start}
+.mban h2{font-size:clamp(32px,4.4vw,48px)}.mban p{margin:14px 0 0;color:var(--on);font-size:14px}
+.mban>*:not(.streak){position:relative}
+.streak{position:absolute;width:520px;height:120px;right:10%;top:-40px;background:linear-gradient(100deg,transparent 10%,rgba(214,249,67,.0) 20%,rgba(214,249,67,.85) 55%,rgba(214,249,67,0) 80%);filter:blur(18px);transform:rotate(-14deg);opacity:.75;pointer-events:none}
+.steps{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
+@media (min-width:640px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.steps li{position:relative;background:var(--w);border:1px solid var(--line);border-radius:20px;padding:22px}
+.stn{font-family:var(--fd);font-weight:800;font-size:12px;color:var(--olive)}
+.sti{position:absolute;right:18px;top:18px;width:38px;height:38px;border-radius:12px;background:var(--k);color:var(--lime);display:flex;align-items:center;justify-content:center}
+.steps h3{margin:28px 0 8px;font-size:20px;font-weight:800}.steps p{margin:0;font-size:13px;color:var(--g);line-height:1.5}
+
+/* Bandeau défilant */
+.mq{overflow:hidden;border-block:1px solid var(--line);padding-block:22px;background:var(--cream)}
+.mqt{display:flex;align-items:center;gap:36px;width:max-content;animation:mq 34s linear infinite;font-family:var(--fd);font-weight:800;font-size:clamp(36px,6vw,72px);letter-spacing:-.04em;white-space:nowrap}
+.mqt .o{color:transparent;-webkit-text-stroke:1.5px var(--k)}
+.mqt i{width:14px;height:14px;border-radius:50%;background:var(--lime2);flex:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mqt{animation:none}}
+
+/* Offres */
+.og{display:grid;gap:40px}
+@media (min-width:1100px){.og{grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}}
+.oh h2{font-size:clamp(34px,4.6vw,54px)}
+.ocards{display:grid;gap:14px}
+@media (min-width:640px){.ocards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.oc{position:relative;overflow:hidden;background:var(--w);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.oc.dk-c{background:var(--k);color:var(--w);border-color:var(--k)}
+.oc.dk-c::before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-80px;bottom:-80px;background:radial-gradient(circle,rgba(214,249,67,.35),transparent 65%)}
+.oc>*{position:relative}
+.oi{width:34px;height:34px;border-radius:10px;background:var(--lime);color:var(--k);display:flex;align-items:center;justify-content:center}.oi svg{width:16px;height:16px}
+.oc h3{font-size:19px;font-weight:800;line-height:1.2;margin-top:6px}.oc p{margin:0;font-size:13px;color:var(--g)}.oc.dk-c p{color:var(--on)}
+.oc ul{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:7px;font-size:12.5px;font-weight:500}
+.oc li{display:flex;gap:8px;align-items:center}.oc li svg{width:16px;height:16px;padding:2px;border-radius:50%;background:var(--lime2);color:var(--k);stroke-width:3}
+.om{display:flex;align-items:center;gap:10px;margin-top:10px;text-decoration:none;font-size:11.5px;line-height:1.3;color:inherit}
+.om .bi{width:30px;height:30px}.oc.dk-c .om .bi{background:var(--w);color:var(--k)}
+
+/* Marchés */
+.mk{display:grid;gap:28px;align-items:center;background:var(--w);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,4vw,44px)}
+@media (min-width:1024px){.mk{grid-template-columns:1fr 1.05fr;gap:44px}}
+.mk h2{font-size:clamp(30px,4vw,46px)}
+.docs{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.docs li{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--cream2);font-size:13.5px;font-weight:500;overflow-wrap:anywhere}
+.docs span{width:24px;height:24px;border-radius:50%;background:var(--k);color:var(--lime);display:flex;align-items:center;justify-content:center;flex:none}.docs svg{width:13px;height:13px;stroke-width:3}
+
+/* Appel à l'action */
+.cta{position:relative;overflow:hidden;background:var(--k);color:var(--w);border-radius:28px;padding:clamp(26px,4.5vw,52px);display:grid;gap:28px;align-items:end}
+@media (min-width:1024px){.cta{grid-template-columns:1.3fr .9fr}}
+.cta>*:not(.streak){position:relative}.cta h2{font-size:clamp(32px,4.4vw,50px)}
+.cta p{margin:16px 0 0;color:var(--on);font-size:14px;max-width:520px}
+.cta-r ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px;font-size:13px;font-weight:500}
+.cta-r ul{gap:14px;font-size:15px}.cta-r li{display:flex;gap:16px;align-items:center}.cta-r li .cti{width:44px;height:44px;border-radius:12px;background:rgba(214,249,67,.06);border:1px solid rgba(214,249,67,.35);display:flex;align-items:center;justify-content:center;color:var(--lime);flex:none}.cta-r li svg{width:20px;height:20px;stroke-width:1.8}
+@media (min-width:1024px){.cta-r{justify-self:end}}
+
+/* Contact */
+.ct{position:relative;overflow:hidden;background:var(--k);color:var(--w);padding-top:var(--sec)}
+.ct-glow{position:absolute;left:20%;bottom:-200px;width:900px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(214,249,67,.14),transparent 60%);pointer-events:none}
+.cg{position:relative;display:grid;gap:30px;align-items:center}
+@media (min-width:1024px){.cg{grid-template-columns:1.25fr .75fr;align-items:end}}
+.huge{font-size:clamp(52px,10vw,124px);line-height:.95;letter-spacing:-.05em}
+.ct .lead{color:var(--on)}
+.soc{display:inline-block;font-family:var(--fd);font-weight:600;font-size:12.5px;color:var(--w);text-decoration:none;border-bottom:1px solid #444;padding-bottom:2px}
+.soc:hover{border-color:var(--lime)}
+.ccards{display:grid;gap:10px;width:100%}
+@media (min-width:640px){.ccards{grid-template-columns:repeat(2,minmax(0,1fr))}.ccards .cc:first-child{grid-column:1/-1}}
+.cc{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;background:var(--k2);border:1px solid #1E1E1E;text-decoration:none;color:var(--w);min-width:0}
+.cc>span:nth-child(2){min-width:0;flex:1;overflow-wrap:anywhere}
+.cc b{display:block;font-family:var(--fd);font-size:14px}.cc small{display:block;font-size:12px;color:var(--g2)}
+.cci{width:40px;height:40px;border-radius:50%;background:var(--k3);display:flex;align-items:center;justify-content:center;color:var(--lime);flex:none}
+a.cc:hover{border-color:var(--lime)}a.cc>svg{width:16px;height:16px;color:var(--on)}
+.cv{position:relative;min-height:320px;display:flex;align-items:center;justify-content:center}
+.orb2{width:min(70%,300px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#F4FFC2,#D6F943 30%,#5F7A0B 70%,#1A2104);box-shadow:0 0 80px rgba(214,249,67,.35)}
+.ring2{position:absolute;width:min(95%,420px);aspect-ratio:2.6;border-radius:50%;border:5px solid var(--lime);transform:rotate(-18deg)}
+.sig2{position:absolute;right:4%;bottom:0;font-family:var(--fs);font-size:clamp(52px,6vw,78px);color:#D9D9D9;transform:rotate(-8deg)}
+@media (max-width:1023px){.cv{min-height:240px}}
+.ft{position:relative;margin-top:60px;padding-block:26px calc(26px + env(safe-area-inset-bottom,0px));border-top:1px solid #1E1E1E;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 30px}
+.ft .brand{color:var(--w)}.ft .bt{display:block;border-color:#333}.ft .bt b+b{color:var(--g2)}
+.loc{display:flex;align-items:center;gap:8px;margin:0;font-size:12px;color:var(--on);max-width:300px}.loc svg{color:var(--lime);width:15px;height:15px}
+.fl nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px}.fl nav a{color:var(--g2);text-decoration:none;padding:4px 0}.fl nav a:hover{color:var(--w)}.fl nav .lm{color:var(--lime)}
+.fl p{margin:4px 0 0;font-size:11.5px;color:var(--g2)}
+.hphoto.noimg,.pv.noimg{background:var(--k3)}
+
+/* Texte justifié */
+.lead,.xf p,.pb p:not(.pu),.oc>p,.cred p.j,.steps p,.cta p:not(.sn),.mban p:not(.sn):not(.flow),.trio p{text-align:justify;-webkit-hyphens:auto;hyphens:auto}
+/* Apparition au défilement */
+.rv.pre{opacity:0;transform:translateY(32px);filter:blur(8px)}
+.rv.pre.in{opacity:1;transform:none;filter:none;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1),filter .8s ease}
+body.ready .h-top,body.ready .hv,body.ready .h-bot{animation:hin .9s cubic-bezier(.2,.7,.2,1) both}
+body.ready .hv{animation-delay:.12s}body.ready .h-bot{animation-delay:.22s}
+@keyframes hin{from{opacity:0;transform:translateY(24px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+@media (prefers-reduced-motion:reduce){body.ready .h-top,body.ready .hv,body.ready .h-bot{animation:none}.fsm{transition:none}.fsm-n a{transition:none}}
+</style>
+
+<div class="loader" id="loader" aria-hidden="true"><div class="ld-in"><svg class="ld-logo" role="img" aria-label="BIE" viewBox="40 40 380 148"><path fill-rule="evenodd" d="M40 40H109.5A35.5 35.5 0 0 1 109.5 111H114.5A38.5 38.5 0 0 1 114.5 188H40ZM70 68H100A15 15 0 0 1 100 98H70ZM70 124H105A18 18 0 0 1 105 160H70Z" fill="currentColor"/><path d="M168 40H238V62H226A10 10 0 0 0 216 72V156A10 10 0 0 0 226 166H238V188H168V166H180A10 10 0 0 0 190 156V72A10 10 0 0 0 180 62H168Z" fill="#D6F943"/><path d="M256 40H364V68H286V98H350V124H286V160H364V188H256Z" fill="currentColor"/><rect x="382" y="160" width="28" height="28" rx="4" fill="#D6F943"/></svg><div class="ld-bar"><span id="ldb"></span></div><div class="ld-meta"><span>BÉNIN INFRASTRUCTURES</span><span id="ldp">000%</span></div></div></div>
+
+<header class="top" id="top" lang="fr">
+<a class="brand" href="#accueil" aria-label="BIE – Accueil"><svg class="logo" role="img" aria-label="BIE" viewBox="40 40 380 148"><path fill-rule="evenodd" d="M40 40H109.5A35.5 35.5 0 0 1 109.5 111H114.5A38.5 38.5 0 0 1 114.5 188H40ZM70 68H100A15 15 0 0 1 100 98H70ZM70 124H105A18 18 0 0 1 105 160H70Z" fill="currentColor"/><path d="M168 40H238V62H226A10 10 0 0 0 216 72V156A10 10 0 0 0 226 166H238V188H168V166H180A10 10 0 0 0 190 156V72A10 10 0 0 0 180 62H168Z" fill="#D6F943"/><path d="M256 40H364V68H286V98H350V124H286V160H364V188H256Z" fill="currentColor"/><rect x="382" y="160" width="28" height="28" rx="4" fill="#D6F943"/></svg><span class="bt"><b>BÉNIN INFRA &amp;</b><b>ÉNERGIE</b></span></a>
+<nav class="nav" aria-label="Navigation principale">
+<a href="#accueil" class="on">Accueil</a>
+<div class="dd"><button type="button" class="dd-b" aria-expanded="false" aria-controls="ddm">Expertises <svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+<div class="dd-m" id="ddm"><a href="#expertises"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V8h12v13"/><path d="M4 8h16"/><path d="M10 21v-5h4v5"/><path d="M9 4h6v4H9z"/></svg>BTP &amp; Génie civil</a><a href="#expertises"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Énergie solaire</a><a href="#expertises"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><circle cx="4" cy="12" r="2"/><circle cx="20" cy="12" r="2"/><path d="M12 12V4"/><circle cx="12" cy="4" r="2"/><path d="M12 12v8"/><circle cx="12" cy="20" r="2"/></svg>Réseaux &amp; Fibre</a><a href="#expertises"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M9 15a4 4 0 0 1 6 0M11 17.5a1.5 1.5 0 0 1 2 0"/></svg>Maison connectée</a><a href="#expertises"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4z"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>IA &amp; Data</a></div></div>
+<a href="#projets">Projets</a><a href="#apropos">À propos</a><a href="#offres">Offres</a><a href="#contact">Contact</a>
+</nav>
+<div class="hr">
+<a class="btn-o wa-link top-wa" href="#contact" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>Discutons</a>
+<a class="wa-sq wa-link" href="#contact" target="_blank" rel="noopener" aria-label="Discuter sur WhatsApp"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+<button type="button" class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="fsm"><span></span><span></span><span></span></button>
+</div>
+</header>
+
+<div class="fsm" id="fsm" aria-hidden="true" lang="fr">
+<div class="fsm-top"><a class="brand" href="#accueil"><svg class="logo" role="img" aria-label="BIE" viewBox="40 40 380 148"><path fill-rule="evenodd" d="M40 40H109.5A35.5 35.5 0 0 1 109.5 111H114.5A38.5 38.5 0 0 1 114.5 188H40ZM70 68H100A15 15 0 0 1 100 98H70ZM70 124H105A18 18 0 0 1 105 160H70Z" fill="currentColor"/><path d="M168 40H238V62H226A10 10 0 0 0 216 72V156A10 10 0 0 0 226 166H238V188H168V166H180A10 10 0 0 0 190 156V72A10 10 0 0 0 180 62H168Z" fill="#D6F943"/><path d="M256 40H364V68H286V98H350V124H286V160H364V188H256Z" fill="currentColor"/><rect x="382" y="160" width="28" height="28" rx="4" fill="#D6F943"/></svg><span class="bt"><b>BÉNIN INFRA &amp;</b><b>ÉNERGIE</b></span></a>
+<button type="button" class="fsm-x" id="fsmx" aria-label="Fermer le menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<nav class="fsm-n" aria-label="Menu"><a href="#accueil"><small>01</small>Accueil</a><a href="#expertises"><small>02</small>Expertises</a><a href="#projets"><small>03</small>Projets</a><a href="#apropos"><small>04</small>À propos</a><a href="#offres"><small>05</small>Offres</a><a href="#contact"><small>06</small>Contact</a></nav>
+<a class="btn-l fsm-cta wa-link" href="#contact" target="_blank" rel="noopener"><span class="bi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>DÉMARRER UN PROJET</a>
+<p class="fsm-f">COTONOU, BÉNIN · DISPONIBLE</p>
+</div>
+
+<a class="float-cta wa-link" id="fcta" href="#contact" target="_blank" rel="noopener"><span class="fci"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>DISCUTONS</a>
+
+<main lang="fr">
+<section class="hero" id="accueil">
+<span class="blob b1"></span><span class="blob b2"></span>
+<div class="wrap hg">
+<div class="h-top">
+<span class="chip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>BTP <b>●</b> Énergie <b>●</b> Réseaux <b>●</b> IA</span>
+<h1>Nous bâtissons des <span class="hl-g">infrastructures solides</span> qui font avancer le Bénin.</h1>
+<p class="lead">BIE conçoit et réalise des ouvrages de génie civil, des installations solaires, des réseaux et des bâtiments connectés pour l'État, les collectivités et les entreprises.</p>
+</div>
+<div class="hv">
+<span class="ring" aria-hidden="true"></span>
+<div class="hphoto"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V8h12v13"/><path d="M4 8h16"/><path d="M10 21v-5h4v5"/><path d="M9 4h6v4H9z"/></svg>Photo de chantier<br>à ajouter</span></div>
+<a class="fc fc1" href="#projets"><span class="fi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span><strong>Panneaux flexibles</strong><small>Légers, pour toitures courbes</small></span><span class="fa"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+<a class="fc fc2" href="#projets"><span class="fi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4z"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><span><strong>IA de chantier</strong><small>Vidéo-analyse &amp; drones</small></span><span class="fa"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+<a class="fc fc3" href="#projets"><span class="fi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M9 15a4 4 0 0 1 6 0M11 17.5a1.5 1.5 0 0 1 2 0"/></svg></span><span><strong>Maison connectée</strong><small>Énergie, sécurité &amp; confort</small></span></a>
+</div>
+<div class="h-bot">
+<div class="tiles"><div class="tile"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V8h12v13"/><path d="M4 8h16"/><path d="M10 21v-5h4v5"/><path d="M9 4h6v4H9z"/></svg></span>BTP</div><div class="tile"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>Solaire</div><div class="tile"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><circle cx="4" cy="12" r="2"/><circle cx="20" cy="12" r="2"/><path d="M12 12V4"/><circle cx="12" cy="4" r="2"/><path d="M12 12v8"/><circle cx="12" cy="20" r="2"/></svg></span>Réseaux</div><div class="tile"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4z"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span>IA &amp; Data</div></div>
+<div class="acts"><a class="btn-l wa-link" href="#contact" target="_blank" rel="noopener"><span class="bi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>Travailler avec nous</a><a class="btn-w" href="#projets"><span class="bi d"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>Voir nos projets</a></div>
+<p class="avail"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="dot"></span>Disponibles pour de nouveaux projets</p>
+</div>
+</div>
+<div class="wrap"><div class="stats rv"><div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg><span><strong>5</strong><small>Pôles d'expertise</small></span></div><div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></svg><span><strong>1</strong><small>Interlocuteur unique</small></span></div><div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg><span><strong>9</strong><small>Projets proposés</small></span></div><div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2"/><path d="M9 15 6 12c2-6 7-9 14-9 0 7-3 12-9 14z"/><circle cx="15" cy="9" r="1.5"/></svg><span><strong>100%</strong><small>Engagement &amp; qualité</small></span></div></div></div>
+</section>
+
+<section class="dk" id="expertises"><div class="wrap">
+<div class="dh">
+<div class="rv"><p class="sn d"><b>02</b><i></i>Nos expertises en vedette</p><h2>Des métiers<br>qui bâtissent<br><span class="lime">l'avenir.</span></h2>
+<p class="lead">BTP, énergie, réseaux, maison connectée et IA : des métiers complémentaires, coordonnés par une seule équipe, pour livrer des infrastructures complètes.</p>
+<div class="acts"><a class="btn-l" href="#projets"><span class="bi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>Voir nos projets</a><a class="btn-g" href="#apropos">En savoir plus</a></div></div>
+<div class="dvis rv noimg"><span class="orb"></span></div>
+</div>
+<div class="xrow" tabindex="0" aria-label="Nos expertises"><article class="xc rv"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V8h12v13"/><path d="M4 8h16"/><path d="M10 21v-5h4v5"/><path d="M9 4h6v4H9z"/></svg></div><p class="xn">01</p><h3>BTP &amp; Génie civil</h3><p class="xm">Bâtiments · VRD</p><div class="xf"><p>Bâtiments, voiries et ouvrages qui portent le pays.</p><a class="ar" href="#projets" aria-label="Voir : BTP &amp; Génie civil"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="xc rv"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><p class="xn">02</p><h3>Énergie solaire</h3><p class="xm">Solaire · Stockage</p><div class="xf"><p>Panneaux flexibles, batteries et centrales solaires.</p><a class="ar" href="#projets" aria-label="Voir : Énergie solaire"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="xc rv"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><circle cx="4" cy="12" r="2"/><circle cx="20" cy="12" r="2"/><path d="M12 12V4"/><circle cx="12" cy="4" r="2"/><path d="M12 12v8"/><circle cx="12" cy="20" r="2"/></svg></div><p class="xn">03</p><h3>Réseaux &amp; Fibre</h3><p class="xm">Télécoms · FTTH</p><div class="xf"><p>Réseaux mobiles et fixes, fibre optique de bout en bout.</p><a class="ar" href="#projets" aria-label="Voir : Réseaux &amp; Fibre"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="xc rv"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M9 15a4 4 0 0 1 6 0M11 17.5a1.5 1.5 0 0 1 2 0"/></svg></div><p class="xn">04</p><h3>Maison connectée</h3><p class="xm">Domotique · Sécurité</p><div class="xf"><p>Énergie, sécurité et confort pilotés depuis le téléphone.</p><a class="ar" href="#projets" aria-label="Voir : Maison connectée"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="xc rv"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4z"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div><p class="xn">05</p><h3>IA &amp; Data</h3><p class="xm">SIG · Vidéo-analyse</p><div class="xf"><p>L'intelligence artificielle au service des chantiers.</p><a class="ar" href="#projets" aria-label="Voir : IA &amp; Data"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article></div>
+<div class="sbar rv"><div class="sb-t"><span class="si"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><b>DES SOLUTIONS POUR<br>UN BÉNIN PLUS FORT.</b></div><div class="sb-l"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V8h12v13"/><path d="M4 8h16"/><path d="M10 21v-5h4v5"/><path d="M9 4h6v4H9z"/></svg>BTP</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Solaire</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><circle cx="4" cy="12" r="2"/><circle cx="20" cy="12" r="2"/><path d="M12 12V4"/><circle cx="12" cy="4" r="2"/><path d="M12 12v8"/><circle cx="12" cy="20" r="2"/></svg>Réseaux</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><circle cx="4" cy="12" r="2"/><circle cx="20" cy="12" r="2"/><path d="M12 12V4"/><circle cx="12" cy="4" r="2"/><path d="M12 12v8"/><circle cx="12" cy="20" r="2"/></svg>Fibre optique</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M9 15a4 4 0 0 1 6 0M11 17.5a1.5 1.5 0 0 1 2 0"/></svg>Maison connectée</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4z"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>IA &amp; Data</span></div></div>
+</div></section>
+
+<section class="dk dk2" id="projets"><div class="wrap">
+<p class="sn d"><b>02.1</b><i></i>Nos propositions de projets</p>
+<div class="s2h rv"><div><h2>Des projets qui<br>créent <span class="lime">de la valeur.</span></h2>
+<p class="lead">Des idées concrètes, prêtes à étudier avec vous, dans chacun de nos domaines de compétence.</p></div>
+<div class="filters" role="group" aria-label="Filtrer les projets"><button type="button" aria-pressed="true" data-f="all">Tous <i>9</i></button><button type="button" aria-pressed="false" data-f="Solaire">Solaire <i>4</i></button><button type="button" aria-pressed="false" data-f="BTP">BTP <i>1</i></button><button type="button" aria-pressed="false" data-f="Réseaux">Réseaux <i>1</i></button><button type="button" aria-pressed="false" data-f="Maison">Bâtiment connecté <i>1</i></button><button type="button" aria-pressed="false" data-f="IA">IA &amp; Data <i>2</i></button></div></div>
+<div class="pgrid"><article class="pc rv" data-f="Solaire"><div class="pv noimg"></div><span class="ptag">Solaire</span><span class="pnum">01</span><div class="pb"><h3>Toitures solaires flexibles pour marchés couverts</h3><p>Des panneaux légers collés sur les toitures en tôle des marchés, sans renforcer la charpente : éclairage, chambres froides et recharge pour les commerçants.</p><p class="pu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Moins de délestages pour les vendeurs</p></div><a class="ar wa-link" href="#contact" target="_blank" rel="noopener" aria-label="Discuter du projet : Toitures solaires flexibles pour marchés couverts"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></article><article class="pc rv" data-f="Solaire"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><span class="ptag">Solaire</span><span class="pnum">02</span><div class="pb"><h3>Centres de santé alimentés au solaire</h3><p>Panneaux, batteries LiFePO4 et onduleurs hybrides pour garder la lumière, les réfrigérateurs à vaccins et le matériel médical en service jour et nuit.</p><p class="pu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Soins continus, même hors réseau</p></div><a class="ar wa-link" href="#contact" target="_blank" rel="noopener" aria-label="Discuter du projet : Centres de santé alimentés au solaire"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></article><article class="pc rv" data-f="Solaire"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><span class="ptag">Solaire</span><span class="pnum">03</span><div class="pb"><h3>Éclairage public solaire intelligent</h3><p>Lampadaires autonomes avec détection de présence et suivi à distance des pannes, pour les rues, les routes et les places publiques.</p><p class="pu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Plus de sécurité, zéro facture</p></div><a class="ar wa-link" href="#contact" target="_blank" rel="noopener" aria-label="Discuter du projet : Éclairage public solaire intelligent"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></article><article class="pc rv" data-f="Solaire"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><span class="ptag">Solaire</span><span class="pnum">04</span><div class="pb"><h3>Pompage solaire pour l'eau et l'irrigation</h3><p>Forages équipés de pompes solaires pour l'eau potable des villages, le maraîchage et l'élevage.</p><p class="pu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Eau disponible toute l'année</p></div><a class="ar wa-link" href="#contact" target="_blank" rel="noopener" aria-label="Discuter du projet : Pompage solaire pour l'eau et l'irrigation"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></article><article class="pc rv" data-f="Réseaux"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/><circle cx="4" cy="12" r="2"/><circle cx="20" cy="12" r="2"/><path d="M12 12V4"/><circle cx="12" cy="4" r="2"/><path d="M12 12v8"/><circle cx="12" cy="20" r="2"/></svg></div><span class="ptag">Réseaux</span><span class="pnum">05</span><div class="pb"><h3>Écoles connectées et autonomes</h3><p>Kit solaire, Wi-Fi et raccordement fibre pour équiper les salles informatiques des collèges et lycées.</p><p class="pu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Le numérique dans chaque école</p></div><a class="ar wa-link" href="#contact" target="_blank" rel="noopener" aria-label="Discuter du projet : Écoles connectées et autonomes"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></article><article class="pc rv" data-f="BTP"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V8h12v13"/><path d="M4 8h16"/><path d="M10 21v-5h4v5"/><path d="M9 4h6v4H9z"/></svg></div><span class="ptag">BTP</span><span class="pnum">06</span><div class="pb"><h3>Sites télécoms clés en main</h3><p>Génie civil, dalles, clôtures, alimentation solaire hybride et liaison fibre des sites des opérateurs, livrés par une seule équipe.</p><p class="pu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Un seul interlocuteur, des délais tenus</p></div><a class="ar wa-link" href="#contact" target="_blank" rel="noopener" aria-label="Discuter du projet : Sites télécoms clés en main"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></article><article class="pc rv" data-f="Maison"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M9 15a4 4 0 0 1 6 0M11 17.5a1.5 1.5 0 0 1 2 0"/></svg></div><span class="ptag">Bâtiment connecté</span><span class="pnum">07</span><div class="pb"><h3>Bâtiments administratifs intelligents</h3><p>Suivi de la consommation, climatisation pilotée, contrôle d'accès et vidéosurveillance pour les mairies et les bureaux publics.</p><p class="pu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Moins de consommation inutile</p></div><a class="ar wa-link" href="#contact" target="_blank" rel="noopener" aria-label="Discuter du projet : Bâtiments administratifs intelligents"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></article><article class="pc rv" data-f="IA"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4z"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div><span class="ptag">IA &amp; Data</span><span class="pnum">08</span><div class="pb"><h3>Surveillance IA des chantiers publics</h3><p>Caméras et vidéo-analyse pour suivre l'avancement, contrôler le port des EPI et sécuriser les sites la nuit.</p><p class="pu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Chantiers suivis en temps réel</p></div><a class="ar wa-link" href="#contact" target="_blank" rel="noopener" aria-label="Discuter du projet : Surveillance IA des chantiers publics"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></article><article class="pc rv" data-f="IA"><div class="pv"><span class="glow"></span><svg class="pvi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><span class="ptag">IA &amp; Data</span><span class="pnum">09</span><div class="pb"><h3>Cartographie SIG des communes</h3><p>Relevés terrain, drone et SIG pour cartographier voiries, réseaux et équipements, avec un tableau de bord pour les élus.</p><p class="pu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Décider sur des données fiables</p></div><a class="ar wa-link" href="#contact" target="_blank" rel="noopener" aria-label="Discuter du projet : Cartographie SIG des communes"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></article></div>
+</div></section>
+
+<section class="cr" id="apropos"><div class="wrap ag">
+<div class="rv">
+<p class="sn"><b>03</b><i></i>Pourquoi BIE</p>
+<p class="tags"><span class="tg"><b></b>BÂTISSEUR BÉNINOIS</span><span>COTONOU</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>AFRIQUE DE L'OUEST</span></p>
+<h2>La même rigueur<br>derrière chaque<br><span class="olive">ouvrage.</span></h2>
+<p class="lead">BIE est une entreprise béninoise d'ingénierie et de travaux basée à Cotonou. Nous aidons l'État, les collectivités et les entreprises à transformer leurs projets d'infrastructure en ouvrages concrets, fiables et durables.</p>
+<div class="trio"><div><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span><p><b>ÉTUDIER</b>Analyser le site et le besoin</p></div><div><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V8h12v13"/><path d="M4 8h16"/><path d="M10 21v-5h4v5"/><path d="M9 4h6v4H9z"/></svg></span><p><b>CONSTRUIRE</b>Réaliser des ouvrages solides</p></div><div><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2"/><path d="M9 15 6 12c2-6 7-9 14-9 0 7-3 12-9 14z"/><circle cx="15" cy="9" r="1.5"/></svg></span><p><b>DURER</b>Maintenir et faire progresser</p></div></div>
+<a class="btn-d" href="#methode"><span class="bi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>PLUS SUR NOTRE MÉTHODE</a>
+</div>
+<div class="aside rv">
+<div class="acard stats3"><div><strong>5</strong><span>Pôles d'expertise</span></div><div><strong>1</strong><span>Interlocuteur unique</span></div><div><strong>9</strong><span>Projets proposés</span></div></div>
+<div class="acard"><p class="ak">NOS DOMAINES</p><div class="chips"><span>Génie civil</span><span>VRD</span><span>Solaire</span><span>Stockage</span><span>Télécoms</span><span>FTTH</span><span>Domotique</span><span>Sécurité</span><span>IA</span><span>SIG</span></div></div>
+<div class="acard cred"><span class="ci"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><div><p class="ak">INGÉNIERIE · TRAVAUX · ÉNERGIE</p><p class="cs">BTP · Énergie · Télécoms</p><p class="j">Une rigueur d'ingénieur au service de chaque chantier : nous relions le génie civil, l'énergie, les réseaux et la donnée pour livrer des ouvrages complets.</p></div></div>
+</div>
+</div></section>
+
+<section class="cr" id="methode" style="padding-top:0"><div class="wrap">
+<div class="mban rv"><span class="streak" aria-hidden="true"></span>
+<div><p class="sn d"><b>04</b><i></i>Notre façon de travailler</p><h2>De l'étude<br>à <span class="lime">l'ouvrage.</span></h2><p>Un processus simple, rigoureux et orienté résultats.</p></div>
+<p class="flow d"><span>Étude</span><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span>Travaux</span><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span>Réception</span></p></div>
+<ol class="steps"><li class="rv"><span class="stn">01</span><span class="sti"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span><h3>Comprendre</h3><p>Nous analysons le site, le besoin et les contraintes.</p></li><li class="rv"><span class="stn">02</span><span class="sti"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg></span><h3>Concevoir</h3><p>Nous dimensionnons et chiffrons une solution claire.</p></li><li class="rv"><span class="stn">03</span><span class="sti"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V8h12v13"/><path d="M4 8h16"/><path d="M10 21v-5h4v5"/><path d="M9 4h6v4H9z"/></svg></span><h3>Réaliser</h3><p>Nous construisons, testons et documentons chaque étape.</p></li><li class="rv"><span class="stn">04</span><span class="sti"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg></span><h3>Réceptionner &amp; maintenir</h3><p>Nous livrons et assurons la maintenance dans la durée.</p></li></ol>
+</div></section>
+
+<div class="mq" aria-hidden="true"><div class="mqt"><span class="">Génie civil</span><i></i><span class="o">Solaire</span><i></i><span class="">Fibre optique</span><i></i><span class="o">Maison connectée</span><i></i><span class="">Intelligence artificielle</span><i></i><span class="o">Réseaux</span><i></i><span class="">Génie civil</span><i></i><span class="o">Solaire</span><i></i><span class="">Fibre optique</span><i></i><span class="o">Maison connectée</span><i></i><span class="">Intelligence artificielle</span><i></i><span class="o">Réseaux</span><i></i></div></div>
+
+<section class="cr" id="offres"><div class="wrap og">
+<div class="oh rv"><p class="sn"><b>05</b><i></i>Nos offres</p><h2>Des offres pour<br>transformer vos<br>projets en<br><span class="olive">ouvrages réels.</span></h2>
+<p class="lead">Nous concevons, construisons et entretenons des infrastructures sur mesure : génie civil, énergie solaire, bâtiments connectés et intelligence artificielle, avec un focus sur la qualité et l'impact réel.</p>
+<div class="trio sm"><div><p><b>ÉCOUTE</b>Comprendre vos besoins</p></div><div><p><b>SOLUTIONS</b>Des solutions adaptées</p></div><div><p><b>RÉSULTATS</b>Un impact mesurable</p></div></div>
+<div class="acts"><a class="btn-d wa-link" href="#contact" target="_blank" rel="noopener"><span class="bi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>DISCUTONS DE VOTRE PROJET</a></div></div>
+<div><p class="flow r"><span>ÉTUDE</span><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span>CONCEPTION</span><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span>RÉALISATION</span><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span>MAINTENANCE</span></p>
+<div class="ocards"><article class="oc rv"><span class="oi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M6 21V8h12v13"/><path d="M4 8h16"/><path d="M10 21v-5h4v5"/><path d="M9 4h6v4H9z"/></svg></span><h3>BTP &amp; Génie civil</h3><p>Des ouvrages solides, livrés dans les délais et documentés.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Bâtiments publics &amp; privés</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Voiries &amp; réseaux divers</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Génie civil télécoms</li></ul><a class="om" href="#projets"><span class="bi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span><span>Tout ce que<br><b>nous proposons</b></span></a></article><article class="oc rv dk-c"><span class="oi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><h3>Énergie solaire</h3><p>Une énergie fiable, du toit d'une maison à la centrale d'une commune.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Panneaux flexibles &amp; bifaciaux</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Batteries &amp; onduleurs</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Lampadaires &amp; pompage</li></ul><a class="om" href="#projets"><span class="bi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span><span>Tout ce que<br><b>nous proposons</b></span></a></article><article class="oc rv"><span class="oi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M9 15a4 4 0 0 1 6 0M11 17.5a1.5 1.5 0 0 1 2 0"/></svg></span><h3>Maison &amp; bâtiment connectés</h3><p>Plus de confort et de sécurité, moins de consommation.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Domotique &amp; suivi d'énergie</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Vidéosurveillance &amp; accès</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Wi-Fi maillé &amp; fibre</li></ul><a class="om" href="#projets"><span class="bi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span><span>Tout ce que<br><b>nous proposons</b></span></a></article><article class="oc rv dk-c"><span class="oi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4z"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><h3>IA &amp; Data</h3><p>Des outils intelligents qui surveillent, prévoient et optimisent.</p><ul><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Vidéo-analyse de chantier</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Maintenance prédictive</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>SIG &amp; tableaux de bord</li></ul><a class="om" href="#projets"><span class="bi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span><span>Tout ce que<br><b>nous proposons</b></span></a></article></div></div>
+</div></section>
+
+<section class="cr" style="padding-top:0"><div class="wrap">
+<div class="cta rv"><span class="streak" aria-hidden="true"></span>
+<div><p class="sn d"><b>06</b><i></i>Un projet en tête ?</p><h2>Construisons<br>ensemble quelque<br>chose <span class="lime">de solide.</span></h2>
+<p>Vous avez un projet, un besoin ou un appel d'offres ? Parlons-en et faisons-en une réalité. Nous vous accompagnons de l'étude à la mise en service.</p></div>
+<div class="cta-r"><ul><li><span class="cti"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4M12 2v3"/></svg></span>Premier échange rapide et gratuit</li><li><span class="cti"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span>Solutions adaptées à vos besoins</li><li><span class="cti"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1 1 0 0 0 1.4-1.4"/><path d="m14 14 2.5 2.5a1 1 0 0 0 1.4-1.4l-3-3"/><path d="m21 3-3.5 1.5-4-1L8 7l1.5 1.5L13 6l5 5 3-2"/><path d="M3 4l4 1 4.5 4.5a1 1 0 0 1-1.4 1.4L8 9 3 14l4 4 1.5-1.5 2 2a1 1 0 0 0 1.4-1.4"/></svg></span>Accompagnement de A à Z</li><li><span class="cti"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2"/><path d="M9 15 6 12c2-6 7-9 14-9 0 7-3 12-9 14z"/><circle cx="15" cy="9" r="1.5"/></svg></span>Focus sur les résultats</li></ul>
+<a class="btn-l wa-link" href="#contact" target="_blank" rel="noopener"><span class="bi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>DISCUTONS MAINTENANT</a></div>
+</div></div></section>
+
+<section class="ct" id="contact"><span class="ct-glow" aria-hidden="true"></span><div class="wrap cg">
+<div class="rv">
+<p class="sn d"><b>07</b><i></i>Contact</p>
+<h2 class="huge">Parlons de<br>votre <span class="lime">projet.</span></h2>
+<p class="lead">BTP, énergie solaire, réseaux, maison connectée ou IA : dites-nous ce que vous voulez construire, nous vous répondons rapidement.</p>
+<div class="acts"><a class="btn-l wa-link" href="#contact" target="_blank" rel="noopener"><span class="bi"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>DÉMARRER UN PROJET</a><a class="soc" href="#contact">[@bie_benin] sur Instagram</a><a class="soc" href="#contact">[@bie_benin] sur TikTok</a></div>
+</div>
+<div class="ccards rv">
+<a class="cc wa-link" href="#contact" target="_blank" rel="noopener"><span class="cci"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span><span><b>WhatsApp</b><small>+229 01 96 15 84 00</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+<div class="cc"><span class="cci"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><b>E-mail</b><small>[contact@votre-domaine]</small></span></div>
+<div class="cc"><span class="cci"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><b>Téléphone</b><small>[+229 téléphone]</small></span></div>
+<div class="cc"><span class="cci"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><b>Siège</b><small>Cotonou, Bénin</small></span></div>
+</div>
+</div>
+<footer class="wrap ft">
+<a class="brand" href="#accueil" aria-label="BIE – Accueil"><svg class="logo" role="img" aria-label="BIE" viewBox="40 40 380 148"><path fill-rule="evenodd" d="M40 40H109.5A35.5 35.5 0 0 1 109.5 111H114.5A38.5 38.5 0 0 1 114.5 188H40ZM70 68H100A15 15 0 0 1 100 98H70ZM70 124H105A18 18 0 0 1 105 160H70Z" fill="currentColor"/><path d="M168 40H238V62H226A10 10 0 0 0 216 72V156A10 10 0 0 0 226 166H238V188H168V166H180A10 10 0 0 0 190 156V72A10 10 0 0 0 180 62H168Z" fill="#D6F943"/><path d="M256 40H364V68H286V98H350V124H286V160H364V188H256Z" fill="currentColor"/><rect x="382" y="160" width="28" height="28" rx="4" fill="#D6F943"/></svg><span class="bt"><b>BÉNIN INFRA &amp;</b><b>ÉNERGIE</b></span></a>
+<p class="loc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Basé à Cotonou, Bénin · Disponible dans toute l'Afrique de l'Ouest</p>
+<div class="fl"><nav aria-label="Liens"><a class="lm" href="#projets">Nos projets</a><a href="#contact">Mentions légales</a><a href="#contact">CGV</a><a href="#contact">Confidentialité</a></nav><p>© 2026 BIE – Bénin Infrastructures &amp; Énergie. Tous droits réservés.</p></div>
+</footer>
+</section>
+</main>
+
+<script>
+/* Numéro WhatsApp : remplacer par le numéro complet, sans + ni espaces (ex. 22901XXXXXXXX) */
+const WHATSAPP_NUMBER="2290196158400";
+const WA_MSG=encodeURIComponent("Bonjour BIE, j'ai vu votre site et j'ai un projet à vous proposer.");
+document.querySelectorAll('.wa-link').forEach(a=>{ if(WHATSAPP_NUMBER) a.href="https://wa.me/"+WHATSAPP_NUMBER+"?text="+WA_MSG; else {a.removeAttribute('target');a.href="#contact";} });
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* Écran de chargement */
+(function(){const L=document.getElementById('loader'),b=document.getElementById('ldb'),p=document.getElementById('ldp');const dur=RM?300:1500,t0=performance.now();
+document.documentElement.classList.add('loading');
+function done(){L.classList.add('out');document.documentElement.classList.remove('loading');document.body.classList.add('ready');setTimeout(()=>L.remove(),700)}
+function step(t){const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3),v=Math.round(e*100);b.style.width=v+'%';p.textContent=String(v).padStart(3,'0')+'%';if(k<1)requestAnimationFrame(step);else setTimeout(done,180)}
+requestAnimationFrame(step);setTimeout(()=>{if(document.getElementById('loader'))done()},4000);})();
+/* En-tête flottant au défilement + bouton Discutons */
+const top_=document.getElementById('top'),fc=document.getElementById('fcta'),hero=document.getElementById('accueil'),ct=document.getElementById('contact');
+function onScroll(){const y=scrollY;top_.classList.toggle('scrolled',y>30);const h=hero.offsetTop+hero.offsetHeight-200,c=ct.getBoundingClientRect().top<innerHeight*.6;fc.classList.toggle('show',y>h&&!c);}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* Menu plein écran */
+const fsm=document.getElementById('fsm'),bg=document.getElementById('burger');
+function menu(o){fsm.classList.toggle('open',o);fsm.setAttribute('aria-hidden',!o);bg.setAttribute('aria-expanded',o);document.documentElement.classList.toggle('lock',o);if(o)document.getElementById('fsmx').focus();else bg.focus();}
+bg.addEventListener('click',()=>menu(true));document.getElementById('fsmx').addEventListener('click',()=>menu(false));
+fsm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(fsm.classList.contains('open'))menu(false);ddClose();}});
+/* Menu déroulant Expertises */
+const ddb=document.querySelector('.dd-b'),ddw=document.querySelector('.dd');
+function ddClose(){ddw.classList.remove('open');ddb.setAttribute('aria-expanded','false')}
+ddb.addEventListener('click',e=>{e.stopPropagation();const o=!ddw.classList.contains('open');ddw.classList.toggle('open',o);ddb.setAttribute('aria-expanded',o)});
+document.addEventListener('click',e=>{if(!ddw.contains(e.target))ddClose()});ddw.querySelectorAll('a').forEach(a=>a.addEventListener('click',ddClose));
+/* Filtres projets */
+const fb=[...document.querySelectorAll('.filters button')],pc=[...document.querySelectorAll('.pc')];
+fb.forEach(b=>b.addEventListener('click',()=>{fb.forEach(x=>x.setAttribute('aria-pressed',x===b));const f=b.dataset.f;pc.forEach(p=>{p.hidden=!(f==='all'||p.dataset.f===f);p.classList.add('in')});}));
+/* Onglet actif */
+const nl=[...document.querySelectorAll('.nav > a')];
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nl.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});['accueil','projets','apropos','offres','contact'].forEach(id=>{const el=document.getElementById(id);if(el)io.observe(el)});
+/* Apparition au défilement (le contenu reste visible sans JavaScript) */
+if(!RM){const rv=[...document.querySelectorAll('.rv')].filter(el=>el.getBoundingClientRect().top>innerHeight);rv.forEach(el=>el.classList.add('pre'));
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io2.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});rv.forEach(el=>io2.observe(el));}}
+</script>
+
+</body></html>
